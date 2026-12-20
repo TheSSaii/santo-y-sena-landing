@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Archivos fuente originales (no se publican; las versiones optimizadas viven en assets/)
+*.heic
+*.HEIC
+*.tiff
+*.TIFF
+*.tif
+Pasted *
+
+# Video de detrás de cámaras (no referenciado por la landing; se puede integrar después)
+assets/videodetras*
+
+# Logs y dependencias locales (el sitio no tiene build)
+*.log
+node_modules/
